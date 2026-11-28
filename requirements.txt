@@ -1,0 +1,5 @@
+streamlit
+requests
+google-genai
+google-adk>=2.0
+pydantic>=2
