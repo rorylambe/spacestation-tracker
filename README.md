@@ -1,8 +1,8 @@
 # 🛰️ Live ISS Tracker: ADK 2.x Multi-Agent Workflow Graph
 
-Click [here](https://spacestation-tracker.streamlit.app) to use the Streamlit web app.
+Click [here](https://spacestation-tracker.streamlit.app) to use the ISS Tracker Streamlit web app.
 
-A Streamlit web app provides the current coordinates of the International Space Station. It uses a small team of AI agents connected in a **cyclic graph workflow** built with Google's [Agent Development Kit (ADK) 2.x](https://adk.dev/).
+The Streamlit web app provides the current coordinates of the International Space Station. It uses a small team of AI agents connected in a **cyclic graph workflow** built with Google's [Agent Development Kit (ADK) 2.x](https://adk.dev/).
 
 It's an example of combining AI agents with **deterministic routing**. Separate agents fetch and verify data, and ordinary Python code decides how the workflow proceeds.
 
@@ -42,7 +42,7 @@ flowchart LR
 
 ```bash
 git clone https://github.com/rorylambe/spacestation-tracker.git
-cd YOUR-REPO
+cd spacestation-tracker
 pip install -r requirements.txt
 ```
 
@@ -65,7 +65,8 @@ The app opens in your browser at `http://localhost:8501`. Paste your Gemini API 
 
 ## Changing the AI model
 
-- The AI model used can be changed in the code by altering the GEMINI_MODEL constant.
+- The AI model that is used can be changed in the code by altering the GEMINI_MODEL constant.
+- When I was testing, I sometimes encountered an error indicating the model was experiencing a spike in traffic, causing the app to break. Alternative models are available [here](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models).
 
 ## Acknowledgements
 
